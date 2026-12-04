@@ -1,0 +1,9 @@
+stages:
+  - test
+
+snyk_security_scan:
+  stage: test
+  script:
+    - echo "Running Snyk security scan..."
+    - npm install
+    - snyk test
